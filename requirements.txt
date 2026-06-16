@@ -1,0 +1,2 @@
+# Dashboard de acompanhamento — usa apenas a biblioteca padrão do Python 3.
+# Visualizações via Chart.js (CDN no dashboard.html — requer internet no browser).
